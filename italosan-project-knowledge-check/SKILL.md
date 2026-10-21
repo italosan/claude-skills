@@ -1,5 +1,5 @@
 ---
-name: project-knowledge-check
+name: "italosan-project-knowledge-check"
 description: Checks that a claude.ai Project knowledge and instructions are current and consistent with what was decided. Use after a decision that changes direction, before closing a chat, or when the user asks whether the knowledge or KB is ok ("la kb è ok?", "check the knowledge").
 ---
 
@@ -12,7 +12,7 @@ It is designed for claude.ai Projects. Outside a Project, say so in one line and
 ## When to run it
 
 - Right after a decision that changes direction (a new tool, a new scope, a dropped option). This is when stale files do the most damage.
-- Before closing a chat. The `recap` skill calls it.
+- Before closing a chat. The `italosan-recap` skill calls it.
 - When the user asks whether the knowledge is ok.
 
 ## Steps
@@ -40,7 +40,7 @@ A short report in the language of the conversation, three parts at most.
 - **For you**, what only the user can do, with the exact file or text to use.
 - **Ok**, a one-line confirmation when nothing else is needed.
 
-No introduction, no list of files that were already fine. When writing in Italian, follow the same style rules as `recap`.
+No introduction, no list of files that were already fine. When writing in Italian, follow the same style rules as `italosan-recap`.
 
 ## Example
 

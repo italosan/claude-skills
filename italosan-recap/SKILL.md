@@ -1,5 +1,5 @@
 ---
-name: recap
+name: "italosan-recap"
 description: Closes a chat in a claude.ai Project with a standard handoff. Use this skill whenever the user writes "recap", "/recap", "let's close here", "wrap up", "chiudiamo qui", "facciamo il recap", or asks how to name the chat, what was done, or what to do in the next chat. Produces Chat name, Done, Next chat, For you (only when needed) and Hook, and nothing else.
 ---
 
@@ -11,7 +11,7 @@ This skill is designed for chats inside a Project. If the chat is not in a Proje
 
 ## Before writing
 
-Run the `project-knowledge-check` skill if it is installed. The next chat reads the Project knowledge first, so a recap is only as good as the files behind it. If the skill is not installed, at least confirm that every document created or changed in this chat is in the knowledge in its latest version.
+Run the `italosan-project-knowledge-check` skill if it is installed. The next chat reads the Project knowledge first, so a recap is only as good as the files behind it. If the skill is not installed, at least confirm that every document created or changed in this chat is in the knowledge in its latest version.
 
 Show the check's own report first, in full, then the recap below it. Do not fold the report into the recap sections. Changes to the knowledge are made without asking, so the user must see each one with its file name. Actions that only the user can take appear in the report and again in For you, so the recap stays complete on its own.
 
