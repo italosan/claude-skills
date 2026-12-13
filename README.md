@@ -22,7 +22,7 @@ These skills are built for claude.ai Projects, where work is split across many c
 | Skill | What it does |
 |---|---|
 | [recap](recap/) | Closes a chat in a claude.ai Project with a standard handoff: chat name, actions for you first, what was done, next chat, notes for other areas, and a handoff to paste into it. |
-| [project-knowledge-check](project-knowledge-check/) | Keeps a Project's knowledge and instructions aligned with what was decided, so the next chat does not start from stale files. `recap` calls it before writing. |
+| [project-knowledge-check](project-knowledge-check/) | Keeps a Project's knowledge and instructions aligned with what was decided and within size limits, so the next chat does not start from stale or truncated files. `recap` calls it before writing. |
 
 ## License
 
